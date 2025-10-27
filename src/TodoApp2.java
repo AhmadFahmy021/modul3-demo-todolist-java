@@ -75,6 +75,7 @@ public class TodoApp2 {
      */
     private static void viewTodo() {
         System.out.println("\n--- DAFTAR TUGAS ---");
+        System.out.println("Kode");
         if (taskList.isEmpty()) {
             System.out.println("Daftar tugas kosong!");
         } else {
